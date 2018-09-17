@@ -1,1 +1,1 @@
-Primera página
+Primera página del Wiki
